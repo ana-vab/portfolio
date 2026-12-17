@@ -204,3 +204,5 @@ h1,h2,h3,p{margin:0}
 .bwf-bar span{margin-left:14px;font:500 12px var(--font-mono);color:#8d9099;letter-spacing:.04em;text-transform:uppercase}
 .bwf img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;background:#fff}
 @media(max-width:900px){.real-head{grid-template-columns:1fr}.sf{position:relative;top:auto;padding-bottom:28px}.bwf{width:100%}.bwf img{aspect-ratio:auto;object-fit:contain}.hero canvas{opacity:.28}}
+
+.ui-h small{display:none!important}
